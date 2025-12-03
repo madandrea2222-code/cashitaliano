@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>تأكيد الطلب — CashItalia</title>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-left">
+    <img src="assets/logo.svg" class="nav-logo" alt="logo">
+    <span class="nav-title">CashItalia</span>
+  </div>
+  <div class="nav-right">
+    <a href="index.html">الرئيسية</a>
+    <a href="confirm.html" class="active">تأكيد الطلب</a>
+    <a href="about.html">عن البرنامج</a>
+    <a href="policy.html">شروط</a>
+    <a href="faq.html">أسئلة</a>
+  </div>
+</nav>
+
+<main class="container small">
+  <h2>تأكيد بيانات التحويل</h2>
+  <div id="confirmationDetails" class="confirm-box">
+    <!-- يتم تعبئتها بواسطة JS -->
+  </div>
+
+  <div class="confirm-actions">
+    <button id="editBtn" class="btn-muted">تعديل</button>
+    <button id="sendBtn" class="btn-primary">تأكيد وإرسال (واتساب)</button>
+  </div>
+</main>
+
+<footer class="footer">
+  <p>© <span id="year2"></span> CashItalia</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

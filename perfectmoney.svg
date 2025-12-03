@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="64" height="64">
+  <circle cx="12" cy="12" r="11" fill="#fff" stroke="#0a74da" stroke-width="1"/>
+  <text x="50%" y="55%" text-anchor="middle" font-size="10" fill="#0a74da" font-family="Arial">PM</text>
+</svg>

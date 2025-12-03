@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>CashItalia — الرئيسية</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-left">
+    <img src="assets/logo.svg" alt="logo" class="nav-logo">
+    <span class="nav-title">CashItalia</span>
+  </div>
+  <div class="nav-right">
+    <a href="index.html" class="active">الرئيسية</a>
+    <a href="confirm.html">تأكيد الطلب</a>
+    <a href="about.html">عن البرنامج</a>
+    <a href="policy.html">شروط</a>
+    <a href="faq.html">أسئلة</a>
+  </div>
+</nav>
+
+<header class="header-hero">
+  <h2>لوحة التحكم</h2>
+  <p>مرحبًا بك — سهل وسريع لإدارة تحويلاتك</p>
+</header>
+
+<main class="container">
+  <section class="cards">
+    <!-- Card: تحويل الأموال -->
+    <article class="card">
+      <h3>تحويل الأموال</h3>
+      <form id="exchangeDashboardForm" class="form-compact">
+        <div class="row">
+          <label>من</label>
+          <select id="fromCurrencyDashboard">
+            <option value="USD">USD - دولار</option>
+            <option value="EUR">EUR - يورو</option>
+            <option value="GBP">GBP - جنيه إسترليني</option>
+            <option value="EGP">EGP - جنيه مصري</option>
+          </select>
+        </div>
+        <div class="row">
+          <label>إلى</label>
+          <select id="toCurrencyDashboard">
+            <option value="EGP">EGP - جنيه مصري</option>
+            <option value="USD">USD - دولار</option>
+            <option value="EUR">EUR - يورو</option>
+            <option value="GBP">GBP - جنيه إسترليني</option>
+          </select>
+        </div>
+        <div class="row">
+          <label>المبلغ</label>
+          <input id="amountDashboard" type="number" placeholder="0.00" required />
+        </div>
+        <div class="row">
+          <label>البنك</label>
+          <select id="bankDashboard">
+            <option value="perfectmoney">PerfectMoney</option>
+            <option value="paypal">PayPal</option>
+            <option value="instapay">InstaPay</option>
+            <option value="etisalat">Etisalat</option>
+            <option value="vodafone">Vodafone</option>
+          </select>
+        </div>
+        <div class="row">
+          <label>رقم الحساب</label>
+          <input id="accountDashboard" type="text" placeholder="مثال: 12345678" required />
+        </div>
+        <div class="row actions">
+          <button id="goConfirmBtn" type="submit" class="btn-primary">انتقال للتأكيد</button>
+          <button id="clearBtn" type="button" class="btn-muted">مسح</button>
+        </div>
+      </form>
+    </article>
+
+    <!-- Card: أسعار العملات (static example) -->
+    <article class="card">
+      <h3>أسعار العملات (توضيحي)</h3>
+      <ul class="rates">
+        <li>1 USD = 30.50 EGP</li>
+        <li>1 EUR = 33.10 EGP</li>
+        <li>1 GBP = 38.20 EGP</li>
+      </ul>
+      <p class="muted">ملاحظة: هذه أسعار توضيحية — للربط بأسعار حية يلزم API خارجي.</p>
+    </article>
+
+    <!-- Card: الحسابات وطرق الاتصال -->
+    <article class="card">
+      <h3>حساباتنا وطرق الدفع</h3>
+      <div class="icons-row">
+        <img src="assets/icons/perfectmoney.svg" alt="perfect" title="PerfectMoney" />
+        <img src="assets/icons/paypal.svg" alt="paypal" title="PayPal" />
+        <img src="assets/icons/instapay.svg" alt="instapay" title="InstaPay" />
+        <img src="assets/icons/etisalat.svg" alt="etisalat" title="Etisalat" />
+        <img src="assets/icons/vodafone.svg" alt="vodafone" title="Vodafone" />
+      </div>
+      <p>للدعم: <a href="https://wa.me/00000000000" target="_blank" rel="noopener">أرسل لنا على واتساب</a></p>
+    </article>
+
+    <!-- Card: طلب جديد / shortcuts -->
+    <article class="card">
+      <h3>اختصارات</h3>
+      <ul class="shortcuts">
+        <li><a href="index.html">طلب جديد</a></li>
+        <li><a href="confirm.html">عرض الطلبات الأخيرة</a></li>
+        <li><a href="about.html">عن CashItalia</a></li>
+      </ul>
+    </article>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> CashItalia — جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
